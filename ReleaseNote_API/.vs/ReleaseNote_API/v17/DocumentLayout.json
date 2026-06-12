@@ -1,0 +1,569 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\data\\imsdappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:data\\imsdappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\repositories\\applicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:repositories\\applicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\repositories\\ccfrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:repositories\\ccfrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\repositories\\serverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:repositories\\serverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\models\\applicationdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:models\\applicationdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\interfaces\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:interfaces\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\interfaces\\iserverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:interfaces\\iserverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\interfaces\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:interfaces\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\interfaces\\iccfrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:interfaces\\iccfrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\interfaces\\iapplicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:interfaces\\iapplicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\controllers\\servercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:controllers\\servercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\controllers\\ccfdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:controllers\\ccfdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\models\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:models\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\models\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:models\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|c:\\users\\equilap41\\source\\repos\\releasenote_api\\models\\ccfviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9971D672-70F1-43C3-83CD-1994EB1F9492}|ReleaseNote_API.csproj|solutionrelative:models\\ccfviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 305,
+          "SelectedChildIndex": 35,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{bdb66994-1ae7-31f2-baea-81e782782493}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{33c88fe3-43b3-374e-9aac-c4679036dce0}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CCFRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\CCFRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CCFRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\CCFRepository.cs",
+              "RelativeToolTip": "Repositories\\CCFRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T05:36:06.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\ApplicationRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ApplicationRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\ApplicationRepository.cs",
+              "RelativeToolTip": "Repositories\\ApplicationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T04:56:12.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationController.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\ApplicationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApplicationController.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\ApplicationController.cs",
+              "RelativeToolTip": "Controllers\\ApplicationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T04:57:32.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:11:40.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IMSDapperContext.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Data\\IMSDapperContext.cs",
+              "RelativeDocumentMoniker": "Data\\IMSDapperContext.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Data\\IMSDapperContext.cs",
+              "RelativeToolTip": "Data\\IMSDapperContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T05:40:12.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:10:19.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\ServerRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ServerRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\ServerRepository.cs",
+              "RelativeToolTip": "Repositories\\ServerRepository.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:15:50.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\TicketRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TicketRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Repositories\\TicketRepository.cs*",
+              "RelativeToolTip": "Repositories\\TicketRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:40:00.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDetails.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\ApplicationDetails.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDetails.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\ApplicationDetails.cs",
+              "RelativeToolTip": "Models\\ApplicationDetails.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T04:54:33.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\ITicketRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITicketRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\ITicketRepository.cs",
+              "RelativeToolTip": "Interfaces\\ITicketRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:37:59.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IServerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\IServerRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IServerRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\IServerRepository.cs",
+              "RelativeToolTip": "Interfaces\\IServerRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:14:48.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IClientRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\IClientRepository.cs",
+              "RelativeToolTip": "Interfaces\\IClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:07:47.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICCFRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\ICCFRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ICCFRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\ICCFRepository.cs",
+              "RelativeToolTip": "Interfaces\\ICCFRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T05:35:18.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IApplicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\IApplicationRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IApplicationRepository.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Interfaces\\IApplicationRepository.cs",
+              "RelativeToolTip": "Interfaces\\IApplicationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T04:55:40.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Data\\DapperContext.cs",
+              "RelativeDocumentMoniker": "Data\\DapperContext.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Data\\DapperContext.cs",
+              "RelativeToolTip": "Data\\DapperContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T04:54:55.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "Controllers\\TicketController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:41:34.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ServerController.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\ServerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ServerController.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\ServerController.cs",
+              "RelativeToolTip": "Controllers\\ServerController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAEEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:21:47.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CcfdetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\CcfdetailsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CcfdetailsController.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Controllers\\CcfdetailsController.cs",
+              "RelativeToolTip": "Controllers\\CcfdetailsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAvwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T05:39:21.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T04:56:48.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-12T04:48:56.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-12T09:07:12.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Server.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\Server.cs",
+              "RelativeDocumentMoniker": "Models\\Server.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\Server.cs",
+              "RelativeToolTip": "Models\\Server.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAnwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:25:29.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\Ticket.cs",
+              "RelativeToolTip": "Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:37:04.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\ClientDto.cs",
+              "RelativeDocumentMoniker": "Models\\ClientDto.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\ClientDto.cs",
+              "RelativeToolTip": "Models\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:06:52.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CCFViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\CCFViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\CCFViewModel.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\ReleaseNote_API\\Models\\CCFViewModel.cs",
+              "RelativeToolTip": "Models\\CCFViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T05:42:39.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
